@@ -12,3 +12,6 @@ sure to get this out.
 
 The idea was somewhat simple: mix 2 colors but at a char level. Make those swap every other frame
 to get the desired 3 (fake) colors per char. That is how I started and finally got to push it further.
+
+Interesting fact: the demo is likely not going to render the same twice in a row, the village and forest
+have randomized sections. The text throughout the village is also randomized - so are the NPCs
